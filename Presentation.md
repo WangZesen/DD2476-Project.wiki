@@ -12,24 +12,18 @@ Then comes to our user interface. Our backend server is written in Python and th
 
 To optimal users' experience, we have added some basic features to our websites.
 * 1. Facets retrieval for filtering: 
-  
-***
 After entering a text query, the elastic search will return a list of the retrieved products. For the products it returned, they have multiple facets such as condition, manufacturer, and size. For each facet, different products can have multiple labels such as excellent, new or old. Our task is to show these different labels so that users can choose the exact label he wants to filter the products. Note that we will show the most-often occurred labels first, so it will be easier to find the exact facet label.
-* 2. Sort with preference rule
-  
-***
+* 2. Sort with preference rule:
 Users can choose the sorting rule they want from the available options such as price (low first), date (new first). Then the retrieved list will be arranged as the selected sorting rule.
-* 3. Price interval
-   
-***
+* 3. Price interval:
 Another feather is the price interval setting. Users can set the expected price limitation to the search engine so it will only show the products within the price range.
 
 Besides of these features, we have also completed some further features:
-* 1. Search Statistic
+* 1. Search Statistic: 
 After the search result is retrieved, a chart of the price distribution will be shown, which will give the users a clearer view of the products market.
-* 2. Spell Check
+* 2. Spell Check: 
 When the user is typing text query into the input box, it will show some of the recommended words below. This will be helpful if the user makes a typo, as he can just click the recommended suggestion below, it will automatically replace the mis-spelling words to the select one.
-* 3. Recommendation System
+* 3. Recommendation System: 
 We also implement a recommendation system in our search engine. When the user has made a search, the system will collect the user's focus products. We scan user's view time on each of the products, so when the user makes another search, the system will generate a recommendation products list which the user may be interested in.
 
 ## image search
